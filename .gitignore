@@ -15,3 +15,6 @@ __pycache__/
 venv/
 .DS_Store
 modeller/
+
+# Model agirliklari depoya girmez (Lambda depolamasinda; bkz. modeller_ras/NEREDE.md)
+*.pt
